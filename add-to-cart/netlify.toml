@@ -1,0 +1,15 @@
+# Netlify — Vite + React (deploy this folder as the site root in Netlify)
+# If your Git repo root is the parent folder, set Base directory to: add-to-cart
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Client-side routing (React Router): send all paths to index.html
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
